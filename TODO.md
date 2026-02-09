@@ -1,0 +1,1 @@
+- [x] Modify CustomTextField widget to use dark text color by adding color: AppColors.textPrimary to the style
